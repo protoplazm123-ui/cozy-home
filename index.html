@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Електрична сушарка для взуття SNAPPSY</title>
-<meta name="claude:search" content="Simple Ukrainian one-product page for a portable electric shoe dryer: a swipeable photo gallery on the left and a quick order form for name and phone on the right, with description and Nova Poshta cash-on-delivery info below. Warm sand and white with a terracotta order button.">
+<title>Розумні ваги Smart Scale S1 з Bluetooth</title>
+<meta name="claude:search" content="Simple Ukrainian one-product page for smart bathroom scales: a swipeable photo gallery on the left and a quick order form for name and phone on the right, with description and Nova Poshta cash-on-delivery info below. Warm sand and white with a terracotta order button.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -66,6 +66,7 @@ input{width:100%;min-height:50px;border-radius:12px;border:1.5px solid var(--lin
 .note{font-size:12px;color:var(--soft);margin:0}
 .quick{margin:0;font-size:13px;line-height:1.4;color:#5a4a3e;background:#fdf0e6;border-radius:10px;padding:8px 10px}
 .quick b{color:var(--accd)}
+.qshort{display:none}
 /* below */
 .info{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;padding:36px 0 40px}
 .card{background:var(--card);border-radius:20px;padding:24px}
@@ -108,7 +109,7 @@ footer a{color:var(--ink);margin-right:16px}
  .info{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){.slides{scroll-behavior:auto}.track,.btn,.btn::after{animation:none}.topbar{justify-content:center}}
-.qshort{display:none}
+
 @media(max-width:860px){
  .wrap{padding-left:0;padding-right:0}
  header{padding:0 14px}
@@ -122,19 +123,21 @@ footer a{color:var(--ink);margin-right:16px}
  .thumbs{display:none !important}
  .box{position:absolute;left:10px;right:10px;top:60px;z-index:4;padding:12px 14px;gap:7px;border-radius:18px;background:#ffffff59;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border:1px solid #ffffff99;box-shadow:0 -6px 30px #0000002a;overflow:visible}
  .box h1{font-size:15px;line-height:1.2}
- .box .ribbon{display:none}
+ .box .ribbon{padding:5px 10px;font-size:13px;border-radius:10px}.box .ribbon .big{font-size:17px}.box .ribbon small{font-size:10.5px}
  .box .price{font-size:24px}.box .old{font-size:14px}
- .box .top-row .off{display:inline-block !important}
- .box .stock{font-size:12px}
- .box form{gap:6px;grid-template-columns:1fr 1fr}
- .box form>div{min-width:0}
+ .box form{gap:6px}
  .box input{background:#ffffffcc;min-height:40px;font-size:16px;border-radius:10px}
  .box .quick{background:#fdf0e6d9;font-size:11px;padding:5px 8px;line-height:1.3}
- .box .quick,.box .btn,.box .msg{grid-column:1/-1}
- .box .quick .qlong{display:none}.box .quick .qshort{display:inline}
  .box .btn{min-height:48px;font-size:16px;border-radius:12px}
  .box .deliv,.box .note{display:none}
  .gbadge{top:auto;bottom:16px;left:12px}
+ .box .ribbon{display:none}
+ .box .top-row .off{display:inline-block !important}
+ .box form{grid-template-columns:1fr 1fr}
+ .box form>div{min-width:0}
+ .box .quick,.box .btn,.box .msg{grid-column:1/-1}
+ .box .quick .qlong{display:none}.box .quick .qshort{display:inline}
+ .box .stock{font-size:12px}
  .info{padding:16px 14px 30px}
  footer{padding:0 14px 24px}
 }
@@ -149,10 +152,11 @@ footer a{color:var(--ink);margin-right:16px}
     <div class="gal">
       <div class="slides-wrap"><div class="gbadge hidden" id="gbadge"></div>
       <div class="slides" id="slides" tabindex="0" aria-label="Фото товару">
-        <img src="img/hero.jpg" alt="Дві білі сушарки для взуття SNAPPSY з кабелем" width="800" height="800">
-        <img src="img/use.jpg" alt="Жінка вставляє сушарки у кросівки" width="800" height="800" loading="lazy">
-        <img src="img/wet.jpg" alt="Мокрі кросівки з сушарками всередині біля розетки" width="800" height="800" loading="lazy">
-        <img src="img/heat.jpg" alt="Схема рівномірного розподілу тепла всередині кросівка" width="800" height="800" loading="lazy">
+        <img src="img/hero.jpg" alt="Білі розумні ваги Smart Scale S1 на підлозі у ванній" width="800" height="800">
+        <img src="img/app.jpg" alt="Ваги поруч зі смартфоном, у застосунку показники складу тіла" width="800" height="800" loading="lazy">
+        <img src="img/feet.jpg" alt="Людина стоїть на вагах, дисплей показує вагу та температуру" width="800" height="800" loading="lazy">
+        <img src="img/room.jpg" alt="Жінка переглядає результати зважування у смартфоні" width="800" height="800" loading="lazy">
+        <img src="img/dumbbell.jpg" alt="Гантель на вагах: можна зважувати і предмети" width="800" height="800" loading="lazy">
       </div></div>
       <div class="gbar">
         <button class="arrow" id="prev" aria-label="Попереднє фото">‹</button>
@@ -162,13 +166,13 @@ footer a{color:var(--ink);margin-right:16px}
     </div>
 
     <aside class="box" id="order">
-      <h1>Електрична сушарка для взуття SNAPPSY, 12 Вт</h1>
+      <h1>Розумні ваги Smart Scale S1 з Bluetooth, до 180 кг</h1>
       <div class="ribbon hidden" id="ribbon"></div>
-      <div class="top-row"><div><span class="price" id="price">549 грн</span><span id="oldp"></span></div><div class="stock">В наявності</div></div>
+      <div class="top-row"><div><span class="price" id="price"></span><span id="oldp"></span></div><div class="stock">В наявності</div></div>
       <form id="f" novalidate>
         <div><label for="name">Ім'я</label><input id="name" name="name" autocomplete="name" required placeholder="Ваше ім'я"></div>
         <div><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+380 __ ___ __ __"></div>
-       <p class="quick"><span class="qlong">Це <b>швидке замовлення</b>: залиште ім'я та телефон, а дані для відправки (місто та відділення Нової пошти) ви вкажете менеджеру в Telegram.</span><span class="qshort"><b>Швидке замовлення</b> — місто й відділення НП вкажете менеджеру в Telegram</span></p>
+        <p class="quick"><span class="qlong">Це <b>швидке замовлення</b>: залиште ім'я та телефон, а дані для відправки (місто та відділення Нової пошти) ви вкажете менеджеру в Telegram.</span><span class="qshort"><b>Швидке замовлення</b> — місто й відділення НП вкажете менеджеру в Telegram</span></p>
         <button class="btn" type="submit" id="buy"><span id="buyt">Замовити зараз</span><small>оплата при отриманні</small></button>
         <div id="m" class="msg hidden" role="status"></div>
       </form>
@@ -184,19 +188,21 @@ footer a{color:var(--ink);margin-right:16px}
   <div class="info">
     <div class="card">
       <h2>Опис</h2>
-      <p>Електрична сушарка для взуття SNAPPSY — компактний пристрій потужністю 12 Вт для рівномірного просушування взуття після прогулянок, тренувань, роботи та активного відпочинку.</p>
-      <p>Завдяки численним вентиляційним отворам і розподілу тепла на 360° сушарка ефективно видаляє вологу з внутрішньої поверхні взуття, зокрема у важкодоступних місцях.</p>
-      <p>Регулярне використання допомагає запобігати накопиченню вологи та появі неприємного запаху. Компактна конструкція зручна для зберігання, подорожей і відряджень.</p>
+      <p>Розумні ваги Smart Scale S1 показують не лише вагу, а й склад тіла: до 15 показників, зокрема індекс маси тіла, відсоток жиру, м'язову та кісткову масу, вміст води, білок і метаболічний вік.</p>
+      <p>Ваги підключаються до смартфона через Bluetooth і безкоштовний застосунок OKOK International (Android та iOS). У ньому зберігається історія вимірювань, видно динаміку та можна ставити цілі.</p>
+      <p>До 8 профілів — зручно для всієї родини. Платформа із загартованого скла, антиковзні накладки, тонкий корпус 2 см. На дисплеї — вага, температура в кімнаті та заряд батарейок.</p>
     </div>
     <div class="card">
       <h2>Характеристики</h2>
       <table>
-        <tr><td>Потужність</td><td>12 Вт</td></tr>
-        <tr><td>Тип сушіння</td><td>Тепловий, 360°</td></tr>
-        <tr><td>Матеріал корпусу</td><td>ABS-пластик</td></tr>
-        <tr><td>Розміри</td><td>18 × 6,5 см</td></tr>
-        <tr><td>Колір</td><td>Біло-сірий</td></tr>
-        <tr><td>Сезон</td><td>Всесезонна</td></tr>
+        <tr><td>Навантаження</td><td>0,1–180 кг</td></tr>
+        <tr><td>Показники</td><td>до 15 (технологія BIA)</td></tr>
+        <tr><td>Підключення</td><td>Bluetooth</td></tr>
+        <tr><td>Застосунок</td><td>OKOK International, Android та iOS</td></tr>
+        <tr><td>Профілі</td><td>до 8 користувачів</td></tr>
+        <tr><td>Платформа</td><td>загартоване скло</td></tr>
+        <tr><td>Розміри</td><td>26 × 26 см, товщина 2 см</td></tr>
+        <tr><td>Додатково</td><td>температура в кімнаті, індикатор заряду, захист від перевантаження</td></tr>
       </table>
       <h2 style="margin-top:20px">Доставка та оплата</h2>
       <ul>
@@ -214,13 +220,15 @@ footer a{color:var(--ink);margin-right:16px}
 {
 // ---- налаштування ----
 const CONFIG = {
-  price: 549,
-  oldPrice: 800,      // тільки справжня попередня ціна, за якою товар реально продавався (наприклад 800). null = не показувати
-  orderEndpoint: "https://script.google.com/macros/s/AKfycbyeve87M2Fk2D6C07FKza9iKLaqr-oT9RKx6zcE12gsWAMLycFJF_zHZ6HEIb9Ye3sB/exec",    // адреса Google Apps Script, який пересилає заявку у ваш Telegram-бот. Порожньо = форма ще не підключена
+  product: "Розумні ваги Smart Scale S1",
+  price: 599,
+  oldPrice: null,      // тільки справжня попередня ціна, за якою товар реально продавався (наприклад 800). null = не показувати
+  orderEndpoint: "https://script.google.com/macros/s/AKfycbyeve87M2Fk2D6C07FKza9iKLaqr-oT9RKx6zcE12gsWAMLycFJF_zHZ6HEIb9Ye3sB/exec",   // адреса Google Apps Script, який пересилає заявку у ваш Telegram-бот. Порожньо = форма ще не підключена
   telegramManager: "", // посилання на менеджера, наприклад https://t.me/your_manager (необов'язково)
   instagram: "https://www.instagram.com/teplidim",
   tiktok: "https://www.tiktok.com/"
 };
+document.getElementById('price').textContent = CONFIG.price + ' грн';
 document.querySelectorAll('.js-ig').forEach(a => a.href = CONFIG.instagram);
 document.querySelectorAll('.js-tt').forEach(a => a.href = CONFIG.tiktok);
 
@@ -265,7 +273,7 @@ f.addEventListener('submit', async e => {
   if (!CONFIG.orderEndpoint) return show('Форма ще не підключена: заявку не надіслано.', 'warn');
   try {
     const r = await fetch(CONFIG.orderEndpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ name, phone, product: 'Сушарка для взуття SNAPPSY', price: CONFIG.price, page: location.href }) });
+      body: JSON.stringify({ name, phone, product: CONFIG.product, price: CONFIG.price, page: location.href }) });
     if (!r.ok) throw 0;
     f.reset();
     show("Дякуємо! Замовлення прийнято. Менеджер напише вам у Telegram, щоб уточнити місто та відділення Нової пошти.", 'ok');
