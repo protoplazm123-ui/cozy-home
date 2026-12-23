@@ -181,7 +181,7 @@ footer a{color:var(--ink);margin-right:16px}
       <div class="deliv">
         <div><b>Доставка:</b> Нова пошта, 1–3 дні</div>
         <div><b>Оплата:</b> тільки накладений платіж, при отриманні</div>
-        <div>Менеджер зв'яжеться з вами в Telegram для уточнення даних</div>
+        <div>Менеджер зв'яжеться з вами в Telegram або Viber для уточнення даних</div>
       </div>
       <p class="note">Натискаючи кнопку, ви погоджуєтесь з <a href="#privacy">політикою конфіденційності</a>.</p>
     </aside>
@@ -221,7 +221,7 @@ footer a{color:var(--ink);margin-right:16px}
 const CONFIG = {
   product: "Аплікатор Кузнєцова Ommassage Yantra Mat",
   price: 649,
-  oldPrice: null,      // тільки справжня попередня ціна, за якою товар реально продавався (наприклад 800). null = не показувати
+  oldPrice: 1000,      // тільки справжня попередня ціна, за якою товар реально продавався (наприклад 800). null = не показувати
   orderEndpoint: "https://script.google.com/macros/s/AKfycbyeve87M2Fk2D6C07FKza9iKLaqr-oT9RKx6zcE12gsWAMLycFJF_zHZ6HEIb9Ye3sB/exec",   // адреса Google Apps Script, який пересилає заявку у ваш Telegram-бот. Порожньо = форма ще не підключена
   telegramManager: "", // посилання на менеджера, наприклад https://t.me/your_manager (необов'язково)
   instagram: "https://www.instagram.com/teplidim",
